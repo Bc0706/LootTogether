@@ -1,0 +1,28 @@
+name: Feature Request
+description: Suggest a new feature or enhancement for LootTogether
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: Describe the dungeon farming or wishlist workflow this would improve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should this feature work in the UI or slash commands?
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Addon Policy Check
+      options:
+        - label: This feature does NOT automate loot rolls, trades, or protected game actions.
+          required: true
+        - label: This feature does NOT require modifying or redistributing ForeverDungeonJournal.
+          required: true

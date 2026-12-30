@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a bug, Lua error, or unexpected behavior in LootTogether
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please include as much detail as possible (do not paste restricted/secret chat payloads).
+  - type: input
+    id: addon-version
+    attributes:
+      label: LootTogether Version
+      placeholder: "e.g. 0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: client-build
+    attributes:
+      label: WoW Forever Build & DungeonJournal Version
+      placeholder: "e.g. Interface 16001, ForeverDungeonJournal 4.0.2 (or Not Installed)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open /lt
+        2. Select dungeon...
+        3. Click...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Lua Error / `/lt status` Output
+      description: Paste any Lua stack trace (with `/console scriptErrors 1`) or `/lt status` output.
+      render: text

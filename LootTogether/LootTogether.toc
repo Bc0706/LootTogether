@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: LootTogether
+## Notes: Standalone dungeon loot wishlist, automatic acquisition tracker, and modular party sync for WoW Forever.
+## Author: LootTogether Contributors
+## Version: 0.2.0
+## OptionalDeps: ForeverDungeonJournal
+## SavedVariablesPerCharacter: LootTogetherDB
+
+Compat.lua
+Storage.lua
+JournalAdapter.lua
+Wishlist.lua
+Acquisition.lua
+Protocol.lua
+PartySync.lua
+UI\Tooltips.lua
+UI\Main.lua
+Core.lua

@@ -1,0 +1,15 @@
+# Third-party installed addon sources; use original installation or private reference
+ForeverDungeonJournal/
+ForeverDungeonJournal*.zip
+vendor/
+reference/
+*.zip
+*.log
+WTF/
+SavedVariables/
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

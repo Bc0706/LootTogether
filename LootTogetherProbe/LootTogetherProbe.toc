@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: LootTogether Probe
+## Notes: Developer diagnostic for journal, inventory and party transport.
+## Version: 0.1.0
+## OptionalDeps: ForeverDungeonJournal
+## SavedVariablesPerCharacter: LootTogetherProbeDB
+
+JournalAdapter.lua
+Probe.lua

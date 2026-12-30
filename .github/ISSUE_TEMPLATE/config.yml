@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live Test Plan & Feasibility Docs
+    url: https://github.com/Bc0706/LootTogether/blob/main/docs/TEST_PLAN.md
+    about: Check the live in-game verification checklist before reporting multiplayer transport behavior.

@@ -1,0 +1,32 @@
+name: Lua 5.1 Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    name: Run Lua 5.1 Regression Suite
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Lua 5.1 runtime (lupa)
+        run: python -m pip install --upgrade pip lupa
+
+      - name: Run all Lua 5.1 test suites
+        run: |
+          python tests/run_lua51.py \
+            tests/run.lua \
+            tests/test_core_wishlist.lua \
+            tests/test_journal_acquisition.lua \
+            tests/test_protocol_partysync.lua \
+            tests/test_integration.lua
